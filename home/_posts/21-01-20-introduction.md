@@ -5,46 +5,15 @@ order: 3
 chapter: home
 ---
 
-# Welcome to [Your Course Name]
+# Welcome to Automotive Self-Learning
 
-This course provides comprehensive coverage of [your subject area]. Whether you're a beginner or looking to deepen your knowledge, this course will guide you through the essential concepts and practical applications.
+From fundamental automotive engineering principles to safe, repeatable DIY maintenance at home — using a real 2018 Mazda CX-5 Skyactiv-G as the hands-on case study.
 
-## What You'll Learn
+Every lesson follows a structured 8-step pedagogical flow with objectives, opening problems, intuition, core engineering principles, worked examples, real-world applications, and tiered exercises — available in both Vietnamese and English.
 
-Throughout this course, you will:
+## Quick Start
 
-- Gain a solid understanding of fundamental concepts in [your subject]
-- Learn practical techniques and methodologies
-- Apply theoretical knowledge to real-world problems
-- Develop critical thinking and problem-solving skills
-
-## Course Structure
-
-The course is organized into chapters, each focusing on a specific topic. You can navigate through the content using the sidebar menu. Each chapter includes:
-
-- **Theoretical explanations** with clear examples
-- **Mathematical formulations** (where applicable)
-- **Practical exercises** to reinforce learning
-- **Real-world applications** and case studies
-
-## Prerequisites
-
-To get the most out of this course, you should have:
-
-- Basic knowledge of [prerequisite 1]
-- Familiarity with [prerequisite 2]
-- [Any other prerequisites]
-
-## How to Use This Course
-
-1. Start with Chapter 0 for an overview
-2. Progress through chapters sequentially or jump to topics of interest
-3. Complete exercises to test your understanding
-4. Refer to the reference materials for deeper exploration
-
-## Support and Feedback
-
-If you have questions or feedback, please:
-- Join our community discussions
-
-Let's begin your learning journey!
+1. Begin with **Chapter 00** to set up garage safety standards and review your DIY toolkit.
+2. Work through **Chapters 01–04** to build mental models of the engine, fluids, 12V electricals, brakes, and suspension.
+3. Open **Chapter 05** alongside the [CX-5 Photo Gallery]({{ site.baseurl }}/en/labs/cx5-2018-gallery/) to practice locating real components.
+4. Track your vehicle's intervals using **Chapter 06** and `automotive_lab/maintenance_log_template.csv`.
