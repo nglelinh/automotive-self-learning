@@ -18,21 +18,13 @@ categories:
 lesson_type: required
 ---
 
-<div class="textbook-objectives" markdown="1">
-**Lab Objectives**
-
-- Identify all 9 core under-hood assemblies across 7 real photographs (annotated + unmarked originals).
-- Apply two verified technical corrections: LHD left/right orientation and the Denso GDI HPFP label.
-- Execute the **5-step dry engine-bay detailing routine** without high-pressure water spray.
-</div>
-
-## Opening Problem
+## Real-World Question
 
 The photographed engine bay is notably dry and oil-free, featuring a fresh Varta Q85 EFB battery (`21-11-26`). Light dry dust rests along the airbox, corrugated intake duct, and harness trays.
 
 **Question:** Should you blast the bay with a pressure washer or clean dry-by-section to safeguard the fuse box, PCM/ECU, and MAF sensor?
 
-## Intuition and Exploration
+## Real Photos & How It Feels
 
 Anchor your orientation on `fig10` by standing at the front bumper and referencing the **driver's seat (LHD)**: center (engine & radiator cap), **vehicle left / driver side** (photo right: DOT 3 reservoir, battery, ECU, airbox, fuse box), and **vehicle right / passenger side** (photo left: washer bottle, ABS/DSC block, hydraulic mount, alternator).
 
@@ -205,10 +197,8 @@ Click any image to zoom; open `<details>` underneath to inspect the unmarked ori
 | **8** | **Washer Cap & ABS/DSC Module** | Right / passenger side (bottom left of photo) |
 | **9** | **Front Right (Passenger-Side) Strut Mount** | Top left of photo |
 
-
 ## Five-Step Dry Engine-Bay Cleaning Procedure
 
-<div class="textbook-example" markdown="1">
 **Step-by-step (~35–45 minutes):**
 
 1. **Wait for complete cooldown:** Rest off 45–60 minutes before touching caps, hoses, or heat shields.
@@ -216,51 +206,13 @@ Click any image to zoom; open `<details>` underneath to inspect the unmarked ori
 3. **Dry-brush & local cleaner:** Brush loose dust from valve cover, 4-runner manifold, and windshield cowl. Apply mild water-based cleaner (e.g., Sonax Engine Cleaner / Liqui Moly) one section at a time and agitate gently.
 4. **Wipe clean & blow dry:** Wipe residue with a damp microfiber towel, follow with a dry towel, remove plastic bags, and blow connectors dry with cool air.
 5. **Dress rubber & verify:** Apply thin rubber/plastic protectant onto a towel and wipe the intake bellows (`fig08`, item 3) and box lids. Idle 5–10 minutes and confirm zero dash warnings.
-</div>
 
-## Applications
+## What to Watch For & DIY Care
 
 Archive `fig01, fig05–fig10` as your baseline snapshot. Re-shoot `fig10` and `fig06` every 6 months to detect early valve-cover seepage, intake-boot cracks, or hydraulic mount leakage (`KD45`).
 
-## Exercises and Extensions
-
-### Tier 1: Computational
-At $1200\ \text{km/month}$ starting from `85,000 km`, how many months remain until the next `15,000 km` MAF cleaning check?
-
-<details markdown="1">
-<summary>Show answer</summary>
-$15000 / 1200 = 12.5$ months ($\approx$ `100,000 km`).
-</details>
-
-### Tier 2: Conceptual
-Name three components on `fig05` that must be masked before spraying wet cleaner.
-
-<details markdown="1">
-<summary>Show answer</summary>
-Fuse & relay box (item 3), PCM/ECU (item 4), and `PE01` MAF sensor (item 6) / positive battery terminal.
-</details>
-
-### Tier 3: Analytical & Proofs
-Give two visual clues from `fig01` and `fig08` confirming item 3 in `fig01` is the GDI HPFP rather than a vacuum pump.
-
-<details markdown="1">
-<summary>Show answer</summary>
-First, the adjacent fuel supply line with a **green quick-connect clip** (`fig01`, item 4) plus gray top spill-valve connector; second, the stamped **Denso** logo visible in original photo `fig08` inside the acoustic-foam shroud.
-</details>
-
-### Tier 4: Comparative & Critical Thinking
-Why keep unmarked original photos inside `<details>` rather than storing only annotated copies?
-
-<details markdown="1">
-<summary>Show answer</summary>
-Circles and callout dots can obscure fine markings (such as `DENSO` or hairline cracks). Preserving originals keeps an untampered single source of truth and lets learners quiz themselves blind.
-</details>
-
-### Tier 5: Exploratory
-Expand `<details>` on `fig10`, point out all 9 major assemblies from memory without reading the table, and note any dust patterns around the radiator cap.
-
-<div class="content-box summary-box textbook-block" markdown="1">
-**Summary**
+<div class="content-box summary-box" markdown="1">
+**Key Takeaways**
 
 - The photographed CX-5 bay is dry and well-kept with a fresh Varta Q85 EFB battery (`21-11-26`).
 - LHD orientation puts brake/battery/ECU/airbox/fuse box on the driver side, washer/ABS/mount/alternator on the passenger side.

@@ -18,23 +18,15 @@ categories:
 lesson_type: required
 ---
 
-<div class="textbook-objectives" markdown="1">
-**Learning Objectives**
-
-- Contrast port fuel injection (PFI) against gasoline direct injection (GDI).
-- Accurately identify the **Denso High-Pressure Fuel Pump (HPFP)** and **green quick-connect clip** (`fig01`).
-- Understand intake valve carbon buildup in GDI engines and fuel-rail depressurization hazards.
-</div>
-
-## Opening Problem
+## Real-World Question
 
 At the driver-side rear corner of the cylinder head (`fig01`, item 3) sits a silver foam-shrouded pump with a gray electrical connector on top and a green quick-connect hose clip right underneath. At idle, it produces a rhythmic mechanical ticking sound.
 
 **Question:** Where does that ticking come from, and why must you never pop open the green clip just to inspect the hose?
 
-## Intuition and Exploration
+## Real Photos & How It Feels
 
-In a GDI engine, gasoline injects directly into the combustion chamber against high compression pressure. An in-tank low-pressure lift pump ($3$–$4\ \text{bar}$) cannot overcome cylinder pressure or atomize fuel finely enough.
+In a GDI engine, gasoline injects directly into the combustion chamber against high compression pressure. An in-tank low-pressure lift pump (3–4 bar) cannot overcome cylinder pressure or atomize fuel finely enough.
 
 A **camshaft-driven HPFP** (marked `DENSO` on `fig08`) boosts pressure dramatically before feeding the rigid steel fuel rail. The ticking noise comes from its spill-valve solenoid opening and closing with every cam lobe event—normal GDI behavior.
 
@@ -48,84 +40,27 @@ A **camshaft-driven HPFP** (marked `DENSO` on `fig08`) boosts pressure dramatica
 <figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">High-pressure fuel injector assembly illustrating the steel body, precision nozzle tip, and electrical solenoid connector. (Photo: <a href="https://commons.wikimedia.org/wiki/File:Bosch_common_rail_injector_(cropped).JPG" target="_blank" rel="noopener">Panoha · CC BY-SA 3.0</a>)</figcaption>
 </figure>
 
-## Formal Definitions and Main Results
+## Key Parts & How It Works
 
-<div class="textbook-definition" markdown="1">
-**Definition 1 (Two-Stage GDI Architecture):**
+**Two-Stage GDI Architecture:**
 
 - **Low-Pressure Supply:** Flexible rubber/nylon line ending in the **green quick-connect clip** (`fig01`, item 4).
 - **High-Pressure Pump (HPFP):** Mechanically driven plunger regulated by the gray top solenoid (`fig01`, item 3), feeding rigid metal rail lines and in-chamber injectors.
-</div>
 
-<div class="textbook-safety" markdown="1">
+<div class="content-box note-box" markdown="1">
 **Residual Pressure Warning**
 
 - Even after key-off, GDI fuel rails and supply lines stay pressurized enough to atomize fuel violently if cracked open.
 - Always follow manufacturer depressurization steps (pulling fuel-pump relay/fuse and running until stall) before servicing fuel fittings. For home inspections, **check visually and by smell only—do not unclip the green connector**.
 </div>
 
-## Worked Examples and Computation
-
-<div class="textbook-example" markdown="1">
-**Example 1 (Pressure Ratio & Static Force):** Suppose a GDI rail operates at $P = 15\ \text{MPa}$ ($150\ \text{bar}$) vs. typical PFI pressure $P_{\text{PFI}} = 0.35\ \text{MPa}$ ($3.5\ \text{bar}$). Compute the pressure ratio and force on a hypothetical plug area $A = 10\ \text{mm}^2 = 10^{-5}\ \text{m}^2$.
-
-**Solution:**
-
-$$
-\frac{P_{\text{GDI}}}{P_{\text{PFI}}} = \frac{15}{0.35} \approx 42.9\times
-$$
-
-$$
-F = P \cdot A = (15 \times 10^6\ \text{Pa}) \times (10^{-5}\ \text{m}^2) = 150\ \text{N}
-$$
-
-That concentrated load explains why high-pressure lines use flared steel fittings rather than rubber hoses and spring clamps.
-</div>
-
-## Applications
+## What to Watch For & DIY Care
 
 - Because gasoline no longer sprays onto the backs of intake valves, PCV oil vapor gradually forms carbon deposits around 80,000–120,000 km.
 - Preventive habits: use quality RON 95 fuel matching high compression requirements, change oil on schedule to limit crankcase vapor, and inspect intake valves at a qualified shop if cold-start hesitation worsens.
 
-## Exercises and Extensions
-
-### Tier 1: Computational
-Convert $20\ \text{MPa}$ into $\text{bar}$ and $\text{psi}$ ($1\ \text{bar} \approx 14.5\ \text{psi}$).
-
-<details markdown="1">
-<summary>Show answer</summary>
-$20\ \text{MPa} = 200\ \text{bar} \approx 2900\ \text{psi}$.
-</details>
-
-### Tier 2: Conceptual
-List two visual clues distinguishing the Skyactiv-G HPFP from a brake vacuum pump.
-
-<details markdown="1">
-<summary>Show answer</summary>
-Fuel feed hose with a **green quick-connect clip**, top gray flow-control solenoid connector, acoustic foam wrap, rigid high-pressure rail line, and the visible **Denso** stamp (`fig08`).
-</details>
-
-### Tier 3: Analytical & Proofs
-Why does direct injection reduce engine knock risk on high-compression designs?
-
-<details markdown="1">
-<summary>Show answer</summary>
-Fuel vaporizing inside the cylinder draws latent heat directly from the compressed air charge (charge cooling), lowering end-of-compression temperature and resisting auto-ignition.
-</details>
-
-### Tier 4: Comparative & Critical Thinking
-Can pour-in tank fuel additives completely remove heavy intake-valve carbon on a GDI engine?
-
-<details markdown="1">
-<summary>Show answer</summary>
-No. Additives help keep injectors and pistons cleaner, yet direct-injected fuel never washes the backs of intake valves. Severe buildup typically requires direct physical cleaning such as walnut blasting at a workshop.
-</details>
-
-### Tier 5: Exploratory
-Compare `fig01` and `fig08` in Lab 1, locate the `DENSO` marking on the original image, and do a flashlight-only leak check around the green clip on your own car.
-
-<div class="content-box summary-box textbook-block" markdown="1">
-**Summary**
+<div class="content-box summary-box" markdown="1">
+**Key Takeaways**
 
 - Item 3 in `fig01` is the **Denso GDI High-Pressure Fuel Pump (HPFP)**; rhythmic ticking is normal.
 - Never detach the green quick-connect line at home without formal depressurization.
