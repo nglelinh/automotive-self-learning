@@ -45,12 +45,12 @@ Tuy nhiên, **tuyệt đối không xịt sơn phủ gầm gốc cao su non/bitu
 <figure class="lab-figure">
   <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/annotated/fig02-rear-right-suspension-muffler.jpg" alt="Ảnh 2 đánh dấu gầm sau bên phụ gồm bầu pô, ống xả, lò xo, phuộc giảm chấn, càng dưới và cụm phanh đĩa CX-5">
   <figcaption>Ảnh 02 · Gầm sau bên phải xe / bên phụ (Lốp Toyo bên phải ảnh) — bản đã đánh dấu số hiệu (nhấn vào ảnh để phóng to).</figcaption>
-  <div class="lab-figure-orig">
-    <details markdown="1">
-      <summary>Xem ảnh gốc chưa đánh dấu để đối chiếu</summary>
-      <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig02-rear-right-suspension-muffler.jpg" alt="Ảnh gốc: Ảnh 2 đánh dấu gầm sau bên phụ gồm bầu pô, ống xả, lò xo, phuộc giảm chấn, càng dưới và cụm phanh đĩa CX-5">
-    </details>
-  </div>
+<div class="lab-figure-orig">
+<details>
+<summary>Xem ảnh gốc chưa đánh dấu để đối chiếu</summary>
+<img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig02-rear-right-suspension-muffler.jpg" alt="Ảnh gốc: Ảnh 2 đánh dấu gầm sau bên phụ gồm bầu pô, ống xả, lò xo, phuộc giảm chấn, càng dưới và cụm phanh đĩa CX-5">
+</details>
+</div>
 </figure>
 
 | Số | Bộ phận | Tình trạng quan sát & Lưu ý chăm sóc |
@@ -67,12 +67,12 @@ Tuy nhiên, **tuyệt đối không xịt sơn phủ gầm gốc cao su non/bitu
 <figure class="lab-figure">
   <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/annotated/fig03-rear-center-flange-subframe.jpg" alt="Ảnh 3 đánh dấu gầm sau trung tâm gồm bầu pô, mặt bích nối ống xả, ống giữa, dầm khung phụ và ốp gầm CX-5">
   <figcaption>Ảnh 03 · Gầm sau góc trung tâm (Mặt bích xả & Khung phụ) — bản đã đánh dấu số hiệu (nhấn vào ảnh để phóng to).</figcaption>
-  <div class="lab-figure-orig">
-    <details markdown="1">
-      <summary>Xem ảnh gốc chưa đánh dấu để đối chiếu</summary>
-      <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig03-rear-center-flange-subframe.jpg" alt="Ảnh gốc: Ảnh 3 đánh dấu gầm sau trung tâm gồm bầu pô, mặt bích nối ống xả, ống giữa, dầm khung phụ và ốp gầm CX-5">
-    </details>
-  </div>
+<div class="lab-figure-orig">
+<details>
+<summary>Xem ảnh gốc chưa đánh dấu để đối chiếu</summary>
+<img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig03-rear-center-flange-subframe.jpg" alt="Ảnh gốc: Ảnh 3 đánh dấu gầm sau trung tâm gồm bầu pô, mặt bích nối ống xả, ống giữa, dầm khung phụ và ốp gầm CX-5">
+</details>
+</div>
 </figure>
 
 | Số | Bộ phận | Tình trạng quan sát & Lưu ý chăm sóc |
@@ -88,12 +88,12 @@ Tuy nhiên, **tuyệt đối không xịt sơn phủ gầm gốc cao su non/bitu
 <figure class="lab-figure">
   <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/annotated/fig04-rear-left-hanger-shield.jpg" alt="Ảnh 4 đánh dấu gầm sau bên lái gồm cao su treo pô, tấm cách nhiệt, bầu pô, lò xo, dây phanh/ABS và càng dưới CX-5">
   <figcaption>Ảnh 04 · Gầm sau bên trái xe / bên lái — bản đã đánh dấu số hiệu (nhấn vào ảnh để phóng to).</figcaption>
-  <div class="lab-figure-orig">
-    <details markdown="1">
-      <summary>Xem ảnh gốc chưa đánh dấu để đối chiếu</summary>
-      <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig04-rear-left-hanger-shield.jpg" alt="Ảnh gốc: Ảnh 4 đánh dấu gầm sau bên lái gồm cao su treo pô, tấm cách nhiệt, bầu pô, lò xo, dây phanh/ABS và càng dưới CX-5">
-    </details>
-  </div>
+<div class="lab-figure-orig">
+<details>
+<summary>Xem ảnh gốc chưa đánh dấu để đối chiếu</summary>
+<img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig04-rear-left-hanger-shield.jpg" alt="Ảnh gốc: Ảnh 4 đánh dấu gầm sau bên lái gồm cao su treo pô, tấm cách nhiệt, bầu pô, lò xo, dây phanh/ABS và càng dưới CX-5">
+</details>
+</div>
 </figure>
 
 | Số | Bộ phận | Tình trạng quan sát & Lưu ý chăm sóc |
