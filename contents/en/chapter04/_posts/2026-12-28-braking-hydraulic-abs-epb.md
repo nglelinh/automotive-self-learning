@@ -30,12 +30,12 @@ Incompressible brake fluid transmits pressure evenly in every direction (Pascal'
 
 <figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
 <img src="{{ site.baseurl }}/assets/images/topics/ch04-disc-brake.jpg" alt="Car disc brake caliper and rotor" style="max-width:100%;height:auto;display:block;margin:0 auto;">
-<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Automotive disc brake assembly featuring the rotor, caliper, and brake pads that clamp to decelerate the wheel. (Photo: <a href="https://commons.wikimedia.org/wiki/File:Disk_brake_dsc03682.jpg" target="_blank" rel="noopener">Wikimedia Commons · CC BY-SA 3.0</a>)</figcaption>
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Automotive disc brake assembly featuring the rotor, caliper, and brake pads that clamp to decelerate the wheel.</figcaption>
 </figure>
 
 <figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
 <img src="{{ site.baseurl }}/assets/images/topics/ch04-abs-hcu.jpg" alt="ABS hydraulic control unit in a car" style="max-width:100%;height:auto;display:block;margin:0 auto;">
-<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">ABS hydraulic control unit (HCU) showing the rigid metal brake lines routed to each wheel cylinder/caliper. (Photo: <a href="https://commons.wikimedia.org/wiki/File:ABS_HCU_April_2018.jpg" target="_blank" rel="noopener">Samf4u · CC BY-SA 4.0</a>)</figcaption>
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">ABS hydraulic control unit (HCU) showing the rigid metal brake lines routed to each wheel cylinder/caliper.</figcaption>
 </figure>
 
 ## Key Parts & How It Works

@@ -32,12 +32,12 @@ Tap water carries dissolved minerals (calcium, magnesium) and chloride ions. Und
 
 <figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
 <img src="{{ site.baseurl }}/assets/images/topics/ch02-oil-filter-cutaway.jpg" alt="Cutaway automotive engine oil filter" style="max-width:100%;height:auto;display:block;margin:0 auto;">
-<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Cutaway view of a spin-on automotive oil filter showing the pleated filter medium that traps metal particles and sludge. (Photo: <a href="https://commons.wikimedia.org/wiki/File:Engine_oil_filter_cutaway.JPG" target="_blank" rel="noopener">Harrikkamies · Public domain</a>)</figcaption>
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Cutaway view of a spin-on automotive oil filter showing the pleated filter medium that traps metal particles and sludge.</figcaption>
 </figure>
 
 <figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
 <img src="{{ site.baseurl }}/assets/images/topics/ch02-oil-dipstick.jpg" alt="Automotive engine oil dipstick" style="max-width:100%;height:auto;display:block;margin:0 auto;">
-<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Engine oil dipstick used to check oil level between MIN/MAX marks and inspect fluid condition at home. (Photo: <a href="https://commons.wikimedia.org/wiki/File:Engine_oil_dipstick.JPG" target="_blank" rel="noopener">Dvortygirl · CC BY-SA 3.0</a>)</figcaption>
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Engine oil dipstick used to check oil level between MIN/MAX marks and inspect fluid condition at home.</figcaption>
 </figure>
 
 ## Key Parts & How It Works

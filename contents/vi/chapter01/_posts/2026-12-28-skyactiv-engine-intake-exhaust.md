@@ -33,12 +33,12 @@ Máy tính động cơ (`PCM/ECU`) giống như một bếp trưởng điều ch
 
 <figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
 <img src="{{ site.baseurl }}/assets/images/topics/ch01-skyactiv-engine.jpg" alt="Động cơ Mazda Skyactiv-G 2.5L thực tế" style="max-width:100%;height:auto;display:block;margin:0 auto;">
-<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Động cơ Mazda Skyactiv-G 2.5L trưng bày mặt cắt: đường nạp, nắp quy-lát và cụm dẫn động phụ. (Ảnh: <a href="https://commons.wikimedia.org/wiki/File:Geneva_MotorShow_2013_-_Mazda_Skyactiv-G2.5L_engine.jpg" target="_blank" rel="noopener">Clément Bucco-Lechat · CC BY-SA 3.0</a>)</figcaption>
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Động cơ Mazda Skyactiv-G 2.5L trưng bày mặt cắt: đường nạp, nắp quy-lát và cụm dẫn động phụ.</figcaption>
 </figure>
 
 <figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
 <img src="{{ site.baseurl }}/assets/images/topics/ch01-throttle-body.jpg" alt="Cụm bướm ga ô tô thực tế" style="max-height:460px;width:auto;margin:0 auto;display:block;">
-<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Cụm bướm ga (throttle body) điều tiết lưu lượng khí nạp vào cổ góp hút theo tín hiệu bàn đạp ga và ECU. (Ảnh: <a href="https://commons.wikimedia.org/wiki/File:Throttle_Body.jpg" target="_blank" rel="noopener">Musay16 · CC BY-SA 4.0</a>)</figcaption>
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Cụm bướm ga (throttle body) điều tiết lưu lượng khí nạp vào cổ góp hút theo tín hiệu bàn đạp ga và ECU.</figcaption>
 </figure>
 
 ## Các bộ phận & Cách hoạt động

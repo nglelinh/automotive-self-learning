@@ -32,12 +32,12 @@ Vì vậy, ở cuối trục cam phía bên lái, hãng bố trí thêm một **
 
 <figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
 <img src="{{ site.baseurl }}/assets/images/topics/ch01-fuel-rail.jpg" alt="Thanh chia xăng và kim phun nhiên liệu động cơ xăng" style="max-height:460px;width:auto;margin:0 auto;display:block;">
-<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Thanh chia xăng (fuel rail) và cụm kim phun nhiên liệu gắn trên động cơ xăng. (Ảnh: <a href="https://commons.wikimedia.org/wiki/File:Multi-point_Gasoline_fuel_injection_rail.jpg" target="_blank" rel="noopener">Flickr user storem · CC BY-SA 2.0</a>)</figcaption>
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Thanh chia xăng (fuel rail) và cụm kim phun nhiên liệu gắn trên động cơ xăng.</figcaption>
 </figure>
 
 <figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
 <img src="{{ site.baseurl }}/assets/images/topics/ch01-common-rail-injector.jpg" alt="Kim phun nhiên liệu cao áp Bosch" style="max-width:100%;height:auto;display:block;margin:0 auto;">
-<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Kim phun nhiên liệu cao áp (common-rail / phun trực tiếp) — tham khảo cấu tạo thân thép, đầu phun lỗ nhỏ và giắc điện điều khiển. (Ảnh: <a href="https://commons.wikimedia.org/wiki/File:Bosch_common_rail_injector_(cropped).JPG" target="_blank" rel="noopener">Panoha · CC BY-SA 3.0</a>)</figcaption>
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Kim phun nhiên liệu cao áp (common-rail / phun trực tiếp) — tham khảo cấu tạo thân thép, đầu phun lỗ nhỏ và giắc điện điều khiển.</figcaption>
 </figure>
 
 ## Các bộ phận & Cách hoạt động

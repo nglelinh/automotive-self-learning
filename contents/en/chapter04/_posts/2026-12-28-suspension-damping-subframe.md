@@ -32,7 +32,7 @@ Without damping (c → 0), the body bounces repeatedly after every bump, hurting
 
 <figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
 <img src="{{ site.baseurl }}/assets/images/topics/ch04-independent-rear-suspension.jpg" alt="Independent rear suspension on an AWD car" style="max-width:100%;height:auto;display:block;margin:0 auto;">
-<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Independent rear suspension layout showing coil springs, dampers, and control links mounted to the rear subframe. (Photo: <a href="https://commons.wikimedia.org/wiki/File:Independent_rear_suspension_AWD.jpg" target="_blank" rel="noopener">Hustvedt · CC BY-SA 3.0</a>)</figcaption>
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Independent rear suspension layout showing coil springs, dampers, and control links mounted to the rear subframe.</figcaption>
 </figure>
 
 ## Key Parts & How It Works
