@@ -38,6 +38,11 @@ Sau khoảng 80.000–90.000 km di chuyển trên đường đô thị Việt Na
 
 Nếu không có giảm chấn ($c \to 0$), xe sẽ cứ nhún lên xuống bồng bềnh mãi sau mỗi ổ gà — giảm độ bám lốp và gây say xe. Ngược lại, **cao su tăm-bông (bump stop)** nằm trên ty phuộc đóng vai trò đệm đàn hồi cuối hành trình, ngăn ty phuộc dập kịch đáy kim loại khi chở nặng qua ổ gà lớn.
 
+<figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
+<img src="{{ site.baseurl }}/assets/images/topics/ch04-independent-rear-suspension.jpg" alt="Hệ thống treo sau độc lập trên ô tô" style="max-width:100%;height:auto;display:block;margin:0 auto;">
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Hệ thống treo sau độc lập với lò xo trụ, giảm chấn (phuộc) và các thanh liên kết gắn trên khung phụ. (Ảnh: <a href="https://commons.wikimedia.org/wiki/File:Independent_rear_suspension_AWD.jpg" target="_blank" rel="noopener">Hustvedt · CC BY-SA 3.0</a>)</figcaption>
+</figure>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-theorem" markdown="1">

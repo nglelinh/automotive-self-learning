@@ -38,6 +38,16 @@ While running, the oil pump circulates fluid up into the cylinder head and beari
 
 Tap water carries dissolved minerals (calcium, magnesium) and chloride ions. Under sustained engine heat, minerals precipitate into scale inside narrow radiator cores and washer jets, restricting cooling capacity and encouraging corrosion. Dedicated pre-mixed coolant and washer fluid eliminate those risks.
 
+<figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
+<img src="{{ site.baseurl }}/assets/images/topics/ch02-oil-filter-cutaway.jpg" alt="Cutaway automotive engine oil filter" style="max-width:100%;height:auto;display:block;margin:0 auto;">
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Cutaway view of a spin-on automotive oil filter showing the pleated filter medium that traps metal particles and sludge. (Photo: <a href="https://commons.wikimedia.org/wiki/File:Engine_oil_filter_cutaway.JPG" target="_blank" rel="noopener">Harrikkamies · Public domain</a>)</figcaption>
+</figure>
+
+<figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
+<img src="{{ site.baseurl }}/assets/images/topics/ch02-oil-dipstick.jpg" alt="Automotive engine oil dipstick" style="max-width:100%;height:auto;display:block;margin:0 auto;">
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Engine oil dipstick used to check oil level between MIN/MAX marks and inspect fluid condition at home. (Photo: <a href="https://commons.wikimedia.org/wiki/File:Engine_oil_dipstick.JPG" target="_blank" rel="noopener">Dvortygirl · CC BY-SA 3.0</a>)</figcaption>
+</figure>
+
 ## Formal Definitions and Main Results
 
 <div class="textbook-definition" markdown="1">

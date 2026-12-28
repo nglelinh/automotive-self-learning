@@ -38,6 +38,16 @@ Khi động cơ đang quay, bơm nhớt đưa dầu lên nắp giàn cò và cá
 
 Đối với két nước và vòi rửa kính, nước máy chứa ion khoáng (canxi, magie) và clo. Khi nóng lên liên tục trong két nước, chúng kết tủa tạo cặn vôi bám vào các ống nhôm siêu mảnh, làm giảm khả năng tản nhiệt và tăng ăn mòn. Vì thế nước làm mát phải dùng **dung dịch pha sẵn chuyên dụng đúng loại** (hoặc pha nước cất/nước khử ion), còn bình rửa kính nên dùng **nước rửa kính chuyên dụng** thay vì nước rửa chén.
 
+<figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
+<img src="{{ site.baseurl }}/assets/images/topics/ch02-oil-filter-cutaway.jpg" alt="Mặt cắt lọc nhớt động cơ Bosch" style="max-width:100%;height:auto;display:block;margin:0 auto;">
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Mặt cắt lọc nhớt động cơ: dầu đi từ vòng ngoài qua lõi giấy xếp nếp để giữ lại mạt kim loại và cặn bẩn. (Ảnh: <a href="https://commons.wikimedia.org/wiki/File:Engine_oil_filter_cutaway.JPG" target="_blank" rel="noopener">Harrikkamies · Public domain</a>)</figcaption>
+</figure>
+
+<figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
+<img src="{{ site.baseurl }}/assets/images/topics/ch02-oil-dipstick.jpg" alt="Que thăm nhớt động cơ ô tô" style="max-width:100%;height:auto;display:block;margin:0 auto;">
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Que thăm nhớt động cơ dùng để kiểm tra mức dầu (MIN/MAX) và màu sắc/độ trong của nhớt tại nhà. (Ảnh: <a href="https://commons.wikimedia.org/wiki/File:Engine_oil_dipstick.JPG" target="_blank" rel="noopener">Dvortygirl · CC BY-SA 3.0</a>)</figcaption>
+</figure>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-definition" markdown="1">

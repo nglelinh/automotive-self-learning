@@ -38,6 +38,11 @@ Standard SLI batteries excel at high burst current for 1–2 seconds followed im
 
 **EFB designs (such as the Varta Silver Dynamic EFB Q85 / 115D23L 70Ah)** use thicker plates and polyester scrim separators to survive repeated start-stop cycling. A **battery current sensor** on the negative clamp reports real-time State of Charge (`SOC`) to enable or inhibit i-Stop.
 
+<figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
+<img src="{{ site.baseurl }}/assets/images/topics/ch03-battery-check.jpg" alt="Mechanic checking 12V car battery voltage" style="max-width:100%;height:auto;display:block;margin:0 auto;">
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Checking a 12V car battery with a multimeter to assess state of charge (SOC) and alternator charging health. (Photo: <a href="https://commons.wikimedia.org/wiki/File:Auto_mechanic_checking_old_car_battery_voltage.jpg" target="_blank" rel="noopener">Shixart1985 · CC BY 2.0</a>)</figcaption>
+</figure>
+
 ## Formal Definitions and Main Results
 
 <div class="textbook-definition" markdown="1">

@@ -38,6 +38,11 @@ Mỗi khi dừng đèn đỏ, tính năng i-Stop tự tắt động cơ nhưng �
 
 Ắc quy **EFB (như Varta Silver Dynamic EFB Q85 / 115D23L 70Ah)** được thiết kế bản cực dày hơn và có lớp màng polyester giữ vật liệu hoạt tính không bong rụng khi sạc/xả liên tục. Ngoài ra, trên cọc âm của CX-5 có gắn **cảm biến dòng điện (Battery Current Sensor)** giúp ECU ước lượng trạng thái sạc (`SOC`) để quyết định có kích hoạt i-Stop hay không.
 
+<figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
+<img src="{{ site.baseurl }}/assets/images/topics/ch03-battery-check.jpg" alt="Kỹ thuật viên đo điện áp ắc quy 12V ô tô" style="max-width:100%;height:auto;display:block;margin:0 auto;">
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Đo kiểm điện áp ắc quy 12V bằng đồng hồ vạn năng để đánh giá trạng thái sạc (SOC) và hệ thống sạc máy phát. (Ảnh: <a href="https://commons.wikimedia.org/wiki/File:Auto_mechanic_checking_old_car_battery_voltage.jpg" target="_blank" rel="noopener">Shixart1985 · CC BY 2.0</a>)</figcaption>
+</figure>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-definition" markdown="1">

@@ -39,6 +39,11 @@ Sort items by **cost of failure** and **specialized tooling**:
 - Low risk, reversible, no lift required (air filters, washer fluid, dry bay care, battery testing, OBD-II logs, tire pressure) $\to$ **Home DIY**.
 - Safety-critical, hydraulic bleeding, alignments, or fluid-specific transmissions (DOT 3 bleed, unfamiliar EPB swaps, alignments, ATF changes, spark plugs/belts, deep underbody repair) $\to$ **Trusted garage / dealer**.
 
+<figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
+<img src="{{ site.baseurl }}/assets/images/topics/ch06-engine-bay-skyactiv.jpg" alt="Mazda Skyactiv-G engine bay overview" style="max-width:100%;height:auto;display:block;margin:0 auto;">
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Mazda Skyactiv-G engine bay overview for cross-checking routine service items (intake, brake fluid, battery, coolant). (Photo: <a href="https://commons.wikimedia.org/wiki/File:2015_Mazda_MX-5_ND_2.0_SKYACTIV-G_160_i-ELOOP_Motorraum.jpg" target="_blank" rel="noopener">Kickaffe (Mario von Berg) · CC BY-SA 4.0</a>)</figcaption>
+</figure>
+
 ## Formal Definitions and Main Results
 
 <div class="textbook-definition" markdown="1">

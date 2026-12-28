@@ -39,6 +39,11 @@ Tư duy kỹ thuật giúp chia việc theo **Chi phí sai số (Cost of Failure
 - Rủi ro thấp, dễ đảo ngược, không cần cầu nâng (lọc gió, nước rửa kính, vệ sinh khoang khô, đo ắc quy, log OBD-II, kiểm tra áp suất lốp) $\to$ **DIY tại nhà**.
 - Liên quan an toàn trực tiếp, xả khí hệ thống áp suất cao hoặc cần căn chỉnh chính xác (thay dầu phanh xả gió 4 bánh, thay má phanh sau EPB nếu chưa quen, chỉnh góc đặt bánh xe, thay dầu hộp số tự động ATF, kiểm tra bugi/dây curoa, xử lý gầm sâu) $\to$ **Gara uy tín / Hãng**.
 
+<figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
+<img src="{{ site.baseurl }}/assets/images/topics/ch06-engine-bay-skyactiv.jpg" alt="Khoang động cơ Mazda Skyactiv-G" style="max-width:100%;height:auto;display:block;margin:0 auto;">
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Tổng quan khoang động cơ Mazda Skyactiv-G để đối chiếu các hạng mục kiểm tra định kỳ (lọc gió, dầu phanh, ắc quy, nước làm mát). (Ảnh: <a href="https://commons.wikimedia.org/wiki/File:2015_Mazda_MX-5_ND_2.0_SKYACTIV-G_160_i-ELOOP_Motorraum.jpg" target="_blank" rel="noopener">Kickaffe (Mario von Berg) · CC BY-SA 4.0</a>)</figcaption>
+</figure>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-definition" markdown="1">

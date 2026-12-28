@@ -39,6 +39,11 @@ Với người quen hệ thống phân tán và observability, ô tô hiện đ�
 - Nếu rò gió sau MAF: ở idle chân không lớn nên khí lọt mạnh làm tổng `STFT + LTFT` dương rất cao (vd. $+18\%$); lên tua 2500 rpm lượng gió chính tăng mạnh khiến tỷ lệ khí lọt giảm xuống, Fuel Trim trở về gần $0\%$.
 - Nếu bơm xăng yếu hoặc MAF đọc thiếu: ở tua cao/tải nặng nhu cầu xăng lớn nên Fuel Trim lại **tăng dương mạnh hơn**.
 
+<figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
+<img src="{{ site.baseurl }}/assets/images/topics/ch03-obd2-connector.jpg" alt="Cổng chẩn đoán OBD-II 16 chân trên xe ô tô" style="max-width:100%;height:auto;display:block;margin:0 auto;">
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Cổng chẩn đoán OBD-II 16 chân (female connector) thường nằm dưới bảng táp-lô phía bên ghế lái. (Ảnh: <a href="https://commons.wikimedia.org/wiki/File:2016-07_ODB-II_connector_01.JPG" target="_blank" rel="noopener">0x010C · CC BY-SA 4.0</a>)</figcaption>
+</figure>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-definition" markdown="1">
