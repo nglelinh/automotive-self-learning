@@ -18,21 +18,13 @@ categories:
 lesson_type: required
 ---
 
-<div class="textbook-objectives" markdown="1">
-**Mục tiêu thực hành**
-
-- Nhận diện trực tiếp và đọc đúng chức năng của toàn bộ 9 cụm thiết bị chính trong khoang động cơ Mazda CX-5 Skyactiv-G thông qua 7 góc chụp thực tế (đã đánh dấu & ảnh gốc đối chiếu).
-- Đánh giá hiện trạng khô ráo, sạch bụi và nhận ra 2 hiệu đính kỹ thuật quan trọng (hướng LHD và cụm Denso HPFP).
-- Hoàn tất quy trình **vệ sinh khoang máy khô 5 bước** an toàn, không dùng tia nước áp lực cao.
-</div>
-
-## Bài toán mở đầu
+## Tình huống thực tế
 
 Khoang động cơ thực tế trong bộ ảnh dưới đây còn rất khô ráo, không thấm dầu ở nắp giàn cò và bình ắc quy Varta Q85 EFB mới thay ngày `21-11-26`. Tuy nhiên, bụi khô và vết ẩm cũ vẫn bám rải rác quanh hộp lọc gió, ống ruột gà và các khe giắc cắm.
 
 **Câu hỏi:** Nên chọn phương án xịt nước áp lực cao hay vệ sinh khô từng vùng để vừa sạch đẹp, bền cao su, vừa bảo toàn tuyệt đối hộp cầu chì, ECU và cảm biến MAF?
 
-## Trực giác và Khám phá
+## Hình ảnh thực tế & Giải thích nhanh
 
 Để tự kiểm tra tự tin mà không bị rối giữa hàng chục đường ống, hãy chia khoang máy (`fig10`) thành 3 vùng cố định tính từ góc nhìn người lái (LHD): **Cụm trung tâm** (động cơ + cổ nạp + két nước), **Cánh trái xe / bên lái** (nhìn đứng trước xe nằm bên phải ảnh: bình dầu phanh, ắc quy, ECU, lọc gió, hộp cầu chì), và **Cánh phải xe / bên phụ** (bên trái ảnh: nước rửa kính, ABS/DSC, chân máy thủy lực, máy phát điện).
 
@@ -205,10 +197,8 @@ Nhấn vào từng ảnh để phóng to; mở mục `<details>` dưới mỗi �
 | **8** | **Nắp bình nước rửa kính & cụm ABS/DSC** | Bên phụ (góc dưới bên trái ảnh) |
 | **9** | **Bát bèo / Ụ giảm xóc trước bên phải (phụ)** | Góc trên bên trái ảnh |
 
-
 ## Quy trình 5 bước tự vệ sinh khoang máy khô tại nhà
 
-<div class="textbook-example" markdown="1">
 **Thực hành từng bước (Thời lượng khoảng 35–45 phút):**
 
 1. **Bước 1 — Chờ nguội hoàn toàn:** Tắt máy ít nhất 45–60 phút để cổ xả, nắp máy và két nước nguội hẳn.
@@ -216,51 +206,13 @@ Nhấn vào từng ảnh để phóng to; mở mục `<details>` dưới mỗi �
 3. **Bước 3 — Quét bụi khô & đánh sạch cục bộ:** Dùng cọ lông mềm quét bụi trên nắp giàn cò, cổ góp 4 nhánh, máng thoát nước chân kính. Xịt nhẹ dung dịch gốc nước trung tính (Sonax Engine Cleaner / Liqui Moly Motorraum-Reiniger hoặc tương đương) lên từng mảng nhỏ rồi dùng cọ đánh tan bụi.
 4. **Bước 4 — Lau sạch & thổi khô:** Dùng khăn microfiber ẩm lau sạch bọt/hóa chất, lau lại bằng khăn khô sạch. Bỏ nilon, dùng máy thổi bụi cầm tay (hoặc sấy mát) làm khô khe giắc cắm.
 5. **Bước 5 — Dưỡng nhựa/cao su & kiểm tra nổ máy:** Xịt dung dịch dưỡng nhựa/cao su lên khăn rồi lau đều lên ống ruột gà (`fig08`, số 3), nắp hộp lọc gió và nắp hộp cầu chì. Đề máy chạy không tải 5–10 phút kiểm tra táp-lô không có đèn báo lỗi.
-</div>
 
-## Ứng dụng
+## Dấu hiệu nhận biết & Lưu ý chăm sóc
 
 Sau khi hoàn thành Lab 1, lưu bộ ảnh `fig01, fig05–fig10` làm **mốc baseline (mốc đối chứng)**. Mỗi 6 tháng chụp lại đúng góc `fig10` và `fig06` để so sánh sớm các dấu hiệu mới xuất hiện như thấm dầu mép nắp giàn cò, nứt ống ruột gà hoặc xì dầu chân máy thủy lực (`KD45`).
 
-## Bài tập và mở rộng
-
-### Bậc 1: Tính toán cơ bản
-Nếu xe chạy trung bình $1200\ \text{km/tháng}$, sau bao nhiêu tháng kể từ mốc `85.000 km` thì đến chu kỳ khuyến nghị tiếp theo để vệ sinh cảm biến MAF (mỗi `15.000 km`)?
-
-<details markdown="1">
-<summary>Xem đáp án</summary>
-$15000 / 1200 = 12.5$ tháng (khoảng 1 năm, ở mốc ~`100.000 km`).
-</details>
-
-### Bậc 2: Hiểu khái niệm
-Nêu tên 3 bộ phận trên `fig05` bắt buộc phải bọc nilon kín nếu có dùng hóa chất dạng xịt ẩm.
-
-<details markdown="1">
-<summary>Xem đáp án</summary>
-Hộp cầu chì & rơ-le (số 3), hộp điều khiển PCM/ECU (số 4) và cảm biến MAF `PE01` (số 6) / cọc dương ắc quy.
-</details>
-
-### Bậc 3: Phân tích và Chứng minh
-Dựa vào `fig01` và `fig08`, giải thích hai bằng chứng thị giác giúp khẳng định cụm số 3 ở `fig01` là bơm xăng cao áp GDI (HPFP) chứ không phải bơm chân không trợ lực phanh.
-
-<details markdown="1">
-<summary>Xem đáp án</summary>
-Thứ nhất, ngay bên cạnh thân bơm có **đường ống nhiên liệu gắn khớp nối nhanh màu xanh lá** (`fig01`, số 4) kèm van điện từ điều tiết lưu lượng giắc xám trên đỉnh. Thứ hai, trên ảnh gốc `fig08` (góc trên bên trái) thấy rõ nhãn hãng **Denso** đúc/khắc trên vỏ bơm cùng khối xốp cách âm giảm tiếng "tách tách" đặc trưng của HPFP.
-</details>
-
-### Bậc 4: So sánh và Tư duy phản biện
-Đánh giá ưu điểm của việc lưu cả **ảnh gốc** và **ảnh đánh dấu số** trong repo học tập thay vì chỉ giữ lại ảnh đã vẽ vòng tròn đỏ.
-
-<details markdown="1">
-<summary>Xem đáp án</summary>
-Vòng tròn đỏ và đường dẫn đôi khi che mất chi tiết rất nhỏ (như chữ `DENSO` hoặc vết nứt chân chim trên ống cao su/dây điện). Giữ ảnh gốc đi kèm trong thẻ `<details>` giúp người học vừa kiểm chứng chéo dữ liệu gốc (single source of truth), vừa có thể tự kiểm tra trí nhớ mà không bị gợi ý trước.
-</details>
-
-### Bậc 5: Khám phá mở rộng
-Mở thẻ `<details>` của `fig10`, tự chỉ lại vị trí 9 cụm thiết bị mà không nhìn bảng chú thích. Ghi nhận vào `automotive_lab/checklist_cx5_2018.md` bất kỳ vết bụi/vệt khô mới nào quanh nắp két nước làm mát.
-
-<div class="content-box summary-box textbook-block" markdown="1">
-**Tóm tắt**
+<div class="content-box summary-box" markdown="1">
+**Điểm cần nhớ**
 
 - Khoang động cơ CX-5 hiện tại khô ráo, sạch đẹp; bình ắc quy Varta Q85 EFB (`21-11-26`) đúng chuẩn i-Stop.
 - Quy ước chuẩn LHD: bên lái chứa phanh/ắc quy/ECU/lọc gió/cầu chì; bên phụ chứa rửa kính/ABS/chân máy/máy phát.
