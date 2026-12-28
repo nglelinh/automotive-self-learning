@@ -38,6 +38,16 @@ Kích theo xe chỉ được thiết kế cho **một mục đích duy nhất**:
 
 Ngược lại, **mễ kê (jack stands)** có 3–4 chân dạng tháp choãi rộng, chốt khóa cơ học bằng thép đặc và hạ tải trọng theo phương thẳng đứng xuống mặt bê tông phẳng. Vì vậy, quy tắc vàng trong gara luôn là: **kích để nâng, mễ kê để đỡ**.
 
+<figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
+<img src="{{ site.baseurl }}/assets/images/topics/ch00-jack-stand.jpg" alt="Mễ kê kim loại đỡ gầm xe ô tô trên nền phẳng" style="max-height:460px;width:auto;margin:0 auto;display:block;">
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Mễ kê (jack stand) đỡ thân xe trên mặt nền cứng phẳng — luôn dùng mễ kê trước khi chui gầm, không chỉ dựa vào kích. (Ảnh: <a href="https://commons.wikimedia.org/wiki/File:Car_jack_stand_supports_the_side_of_a_cream-colored_vehicle_above_a_paved_surface.jpg" target="_blank" rel="noopener">Shixart1985 · CC BY 2.0</a>)</figcaption>
+</figure>
+
+<figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
+<img src="{{ site.baseurl }}/assets/images/topics/ch00-torque-wrench.jpg" alt="Cần siết lực 20–220 Nm gắn đầu khẩu" style="max-width:100%;height:auto;display:block;margin:0 auto;">
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Cần siết lực (click torque wrench 20–220 Nm) giúp kiểm soát lực siết ốc bánh xe và chi tiết máy đúng thông số nhà sản xuất. (Ảnh: <a href="https://commons.wikimedia.org/wiki/File:Torque_wrench_20-220_Nm.jpg" target="_blank" rel="noopener">Lead holder · CC BY-SA 4.0</a>)</figcaption>
+</figure>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-definition" markdown="1">

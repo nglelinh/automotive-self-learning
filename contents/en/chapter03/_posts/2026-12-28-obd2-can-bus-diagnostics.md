@@ -39,6 +39,11 @@ To someone familiar with distributed systems and observability, a modern car is 
 - **Vacuum leak after MAF:** Strong intake vacuum at idle pulls unmetered air in, pushing trims strongly positive (e.g., $+18\%$); at 2500 rpm, main airflow swamps the leak so trims return near $0\%$.
 - **Weak fuel pump or under-reading MAF:** Higher load demands more fuel/air, so trims stay flat or climb **even higher** at 2500 rpm.
 
+<figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
+<img src="{{ site.baseurl }}/assets/images/topics/ch03-obd2-connector.jpg" alt="Female OBD-II 16-pin connector in a car" style="max-width:100%;height:auto;display:block;margin:0 auto;">
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">16-pin female OBD-II diagnostic link connector (DLC), typically located under the dashboard on the driver's side. (Photo: <a href="https://commons.wikimedia.org/wiki/File:2016-07_ODB-II_connector_01.JPG" target="_blank" rel="noopener">0x010C · CC BY-SA 4.0</a>)</figcaption>
+</figure>
+
 ## Formal Definitions and Main Results
 
 <div class="textbook-definition" markdown="1">

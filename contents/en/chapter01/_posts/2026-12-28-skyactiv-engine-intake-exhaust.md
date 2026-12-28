@@ -39,6 +39,16 @@ The engine computer (`PCM/ECU`) targets a stoichiometric air–fuel mass ratio n
 - A leak **upstream** of the MAF still passes through the sensor before entering the cylinders (it mainly lets unfiltered dust in).
 - A leak **downstream** of the MAF introduces *unmeasured air* (vacuum leak). The ECU injects fuel only for the weighed air, resulting in a lean mixture, rough idle, elevated positive `STFT/LTFT`, and potentially fault code `P0171`.
 
+<figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
+<img src="{{ site.baseurl }}/assets/images/topics/ch01-skyactiv-engine.jpg" alt="Mazda Skyactiv-G 2.5L engine" style="max-width:100%;height:auto;display:block;margin:0 auto;">
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Mazda Skyactiv-G 2.5L gasoline engine showing the intake side, cylinder head, and accessory drive. (Photo: <a href="https://commons.wikimedia.org/wiki/File:Geneva_MotorShow_2013_-_Mazda_Skyactiv-G2.5L_engine.jpg" target="_blank" rel="noopener">Clément Bucco-Lechat · CC BY-SA 3.0</a>)</figcaption>
+</figure>
+
+<figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
+<img src="{{ site.baseurl }}/assets/images/topics/ch01-throttle-body.jpg" alt="Automotive throttle body" style="max-height:460px;width:auto;margin:0 auto;display:block;">
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Automotive throttle body regulating intake airflow into the manifold under ECU and accelerator pedal control. (Photo: <a href="https://commons.wikimedia.org/wiki/File:Throttle_Body.jpg" target="_blank" rel="noopener">Musay16 · CC BY-SA 4.0</a>)</figcaption>
+</figure>
+
 ## Formal Definitions and Main Results
 
 <div class="textbook-theorem" markdown="1">

@@ -38,6 +38,16 @@ Chất lỏng không chịu nén truyền áp suất đều theo mọi hướng 
 
 Nhờ hệ thống van độc lập này, khi một bánh sắp khóa cứng lúc phanh gấp (cảm biến ABS đọc tốc độ bánh rơi về 0), cụm ABS sẽ nhấp nhả áp suất riêng bánh đó hàng chục lần mỗi giây để bạn vẫn đánh lái tránh chướng ngại vật được.
 
+<figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
+<img src="{{ site.baseurl }}/assets/images/topics/ch04-disc-brake.jpg" alt="Cụm phanh đĩa và heo phanh ô tô" style="max-width:100%;height:auto;display:block;margin:0 auto;">
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Cụm phanh đĩa ô tô gồm đĩa phanh (rotor), heo phanh (caliper) và má phanh ép trực tiếp tạo lực ma sát. (Ảnh: <a href="https://commons.wikimedia.org/wiki/File:Disk_brake_dsc03682.jpg" target="_blank" rel="noopener">Wikimedia Commons · CC BY-SA 3.0</a>)</figcaption>
+</figure>
+
+<figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
+<img src="{{ site.baseurl }}/assets/images/topics/ch04-abs-hcu.jpg" alt="Cụm bơm thủy lực ABS trên ô tô" style="max-width:100%;height:auto;display:block;margin:0 auto;">
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Cụm thủy lực ABS/DSC (Hydraulic Control Unit) với các ống dầu phanh kim loại chia tới từng bánh xe. (Ảnh: <a href="https://commons.wikimedia.org/wiki/File:ABS_HCU_April_2018.jpg" target="_blank" rel="noopener">Samf4u · CC BY-SA 4.0</a>)</figcaption>
+</figure>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-theorem" markdown="1">
