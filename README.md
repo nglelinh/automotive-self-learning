@@ -1,88 +1,59 @@
-# Course Self-Learning Template
+# Automotive Self-Learning
 
-Khung Jekyll song ngữ (Việt/Anh) cho các khoá tự học. Giao diện và quy ước theo chuẩn học thuật thống nhất:
-bố cục kiểu giáo trình, khối định nghĩa/định lý/bổ đề/chứng minh (∎), đánh số mục tự động, menu chương gập mở
-với bài sắp theo `order`, Minh hoạ nhúng bằng iframe, reel Manim 9:16.
+Kho khóa học tự học kỹ thuật ô tô song ngữ Việt – Anh xây dựng trên nền tảng **Jekyll + MathJax**, tuân theo cùng cấu trúc sư phạm **8 bước – bài tập 5 bậc** với các kho tự học khác trong tài khoản `nglelinh`.
 
-Chương `00` là chương mẫu. Bài 0.1 (`contents/vi/chapter00/_posts/`, `contents/en/chapter00/_posts/`) dùng đủ mọi loại khối: mở file nguồn để chép cú pháp.
+Case study thực hành xuyên suốt khóa học là **Mazda CX-5 đời 2018 (động cơ Skyactiv-G, ~85.000 km)** với bộ **10 ảnh khoang động cơ & khung gầm thực tế** (gồm cả bản đã đánh dấu số thứ tự và bản gốc đối chiếu).
 
-## Bắt đầu một khoá mới
+## Cấu trúc thư mục
 
-1. **Tạo repo** từ template này (GitHub: *Use this template*), đặt tên kiểu `<môn>-self-learning`. Clone vào `~/teaching/`.
-2. **Tên và đường dẫn** trong `_config.yml` (các dòng ghi `CHANGE ME`):
-   - `title`, `description`, `t.vi.title`, `t.vi.description`, `t.en.title`, `t.en.description`
-   - `baseurl: '/<tên-repo>'`, `imgurl`, `repository: nglelinh/<tên-repo>`
-   - `author` nếu người viết khác
-3. **Kế hoạch**: viết `PLAN.md` (mục tiêu, kiến thức cần có, danh sách chương và bài, danh sách reel, Minh hoạ dùng lại).
-4. **Chương**: với mỗi chương `CC` (hai chữ số), tạo `contents/vi/chapterCC/index.html` và `contents/en/chapterCC/index.html`:
-   ```yaml
-   ---
-   layout: page
-   lang: vi            # en cho bản tiếng Anh
-   title: "Tên chương"
-   chapter: "CC"
-   summary: "Một đoạn giới thiệu chương (tuỳ chọn)."
-   ---
-   ```
-   Muốn nhóm chương thành các phần trên menu thì điền `_data/course_parts.yml`.
-5. **Bài học**: `contents/{vi,en}/chapterCC/_posts/YYYY-MM-DD-CC_LL_Ten_Bai.md`, front matter:
-   ```yaml
-   ---
-   layout: post
-   title: "Tên bài"
-   chapter: 'CC'
-   order: LL             # thứ tự trong chương: menu, mục lục chương, bài trước/sau
-   lang: vi
-   categories:
-   - chapterCC
-   lesson_type: required # hoặc optional
-   excerpt: "Một câu tóm tắt (hiện trong mục lục chương)."
-   ---
-   ```
-   Bản vi và en của cùng một bài phải có cùng `chapter` và `order` để nút chuyển ngôn ngữ tìm được nhau.
-6. **Xoá phần mẫu**: chương `00` mẫu (hoặc viết lại thành chương chuẩn bị), `interactives/chapter00/`, `manim/reels/sample_reel.py`, `vo_scripts_sample_reel.py`; sửa `home/_posts/` và `AUTHORS.md`.
-7. **Quy ước riêng của khoá**: thêm một file trong `.cursor/rules/` (ví dụ `<môn>-lessons.mdc`) và mục "Course conventions" trong `AGENTS.md`.
-8. **Cloudflare Pages + đăng nhập Mezon**: làm theo checklist trong [`MEZON_LOGIN.md`](MEZON_LOGIN.md) (tạo project Pages, đặt secret, đăng ký callback Mezon). Mỗi lần push lên `main` thì workflow `.github/workflows/cloudflare-pages.yml` build và deploy. Không dùng GitHub Pages nữa.
+```text
+automotive-self-learning/
+├── _config.yml                         # Cấu hình Jekyll, kramdown + MathJax, danh sách chương
+├── Gemfile                             # github-pages & webrick
+├── index.md                            # Trang chủ tiếng Việt (tổng quan & lộ trình 12 tuần)
+├── en/index.md                         # Trang chủ tiếng Anh
+├── _layouts/                           # default.html, lesson.html
+├── _includes/                          # head, sidebar, footer, lang-switch, interactive-frame, reel
+├── public/css/ & public/js/            # style.css, textbook.css, course.js (lightbox zoom ảnh)
+├── contents/
+│   ├── vi/chapter00..06/_posts/        # 11 bài giảng tiếng Việt (8 bước + 5 bậc bài tập)
+│   └── en/chapter00..06/_posts/        # 11 bài giảng tiếng Anh đồng bộ song ngữ
+├── labs/cx5-2018-gallery.md            # Thư viện nhanh 10 ảnh thực hành CX-5 (VI)
+├── en/labs/cx5-2018-gallery.md         # Thư viện nhanh 10 ảnh thực hành CX-5 (EN)
+├── assets/images/labs/cx5-2018/
+│   ├── annotated/                      # 10 ảnh đã đánh dấu vòng tròn đỏ (fig01..fig10)
+│   └── original/                       # 10 ảnh gốc đối chiếu (fig01..fig10)
+├── automotive_lab/                     # Checklist tự bảo dưỡng, bảng OBD-II, CSV nhật ký xe
+├── tools/
+│   ├── check_latex.py                  # Kiểm tra quy tắc MathJax/kramdown trước khi push
+│   └── verify_repo.py                  # Kiểm tra liên kết ảnh, frontmatter, cặp VI/EN
+└── .github/workflows/pages.yml         # Tự động build & deploy GitHub Pages
+```
 
-## Chạy thử
+## Chạy thử local (Jekyll port 4000)
 
 ```bash
+cd /Users/nguyenlelinh/teaching/automotive-self-learning
 bundle install
-bundle exec jekyll build -d /tmp/<tên-repo>-site      # chỉ build
-bundle exec jekyll serve --port 4002                  # xem thử; cổng 4000/4001 để dành cho việc khác
+bundle exec jekyll serve --port 4000 --livereload
 ```
 
-## Cấu trúc
+Mở trình duyệt tại `http://localhost:4000/automotive-self-learning/`.
 
-```
-_config.yml              tên khoá, baseurl, chuỗi giao diện vi/en (`{% t key %}`)
-_data/course_parts.yml   (tuỳ chọn) nhóm chương thành phần trên menu
-_includes/               head (MathJax), sidebar + sidebar-chapter, reel.html, interactive-frame.html
-_layouts/                default, page (trang chương), post (bài học kiểu giáo trình)
-_plugins/                multilang (chuyển ngôn ngữ), redirect_generator
-contents/{vi,en}/chapterCC/   index.html + _posts/
-interactives/chapterCC/  trang Minh hoạ HTML tự chứa
-public/css/              textbook.css, content-boxes.css, course.css, course-theme.css, ...
-public/js/               mathjax-config.js, textbook.js, script.js, multilang.js
-public/videos/reels/     reel mp4 đã nén
-manim/reels/             mã nguồn reel, common.py, fx_glow.py, vo/ (lồng tiếng)
+## Kiểm tra trước khi commit/push
+
+```bash
+python3 tools/check_latex.py --root . --quiet
+python3 tools/verify_repo.py
 ```
 
-## Viết bài: tóm tắt
+## Đưa lên GitHub (`nglelinh/automotive-self-learning`)
 
-- Công thức: `$...$` inline, `$$...$$` hiển thị. Macro chung (`\R`, `\abs{}`, `\norm{}`...) ở `public/js/mathjax-config.js`.
-- Khối: `<div class="textbook-definition|textbook-theorem|textbook-lemma|textbook-proof" markdown="1">`. Chứng minh tự kết thúc bằng ∎.
-- Giả thuyết, bài toán mở: `<div class="textbook-statement" markdown="1">` với nhãn in đậm như `**Giả thuyết Riemann.**`. Không có nhãn thì tự hiện "Phát biểu" (EN: "Statement"), hoặc đặt nhãn bằng `data-title="Giả thuyết"`. Khối này cũng dùng cho nguyên lý, quy tắc và ý cần ghi nhớ. Kết quả đã chứng minh thì dùng `textbook-theorem`.
-- Khác: `textbook-objectives`, `textbook-example`, `textbook-equation` (đánh số tự động), `content-box insight-box|warning-box|summary-box|note-box textbook-block`, `<details><summary>Đáp án</summary>`.
-- Tiêu đề `##`/`###` được đánh số tự động 1., 1.1 (không kèm số bài). Không gõ số tay.
-- Minh hoạ: `{% include interactive-frame.html path="interactives/chapterCC/ten.html" title="Minh hoạ: ..." %}`.
-- Reel: `{% include reel.html src="ten-reel.mp4" caption="..." %}`. Xem `manim/reels/README.md`.
+```bash
+git init -b main
+git add .
+git commit -m "chore: scaffold bilingual automotive self-learning course with CX-5 photo labs"
+gh repo create nglelinh/automotive-self-learning --public --source=. --remote=origin --push
+```
 
-## Dữ liệu riêng tư
-
-Không bao giờ commit điểm, điểm danh, mã số hay danh sách sinh viên. Để chúng trong thư mục năm (`2026/`) hoặc
-`private/`: cả hai đã có trong `.gitignore` và `exclude` của Jekyll. `media/` (bản ghi, render thô) cũng không commit.
-
-## Giấy phép
-
-MIT, xem `LICENSE.md`. Bố cục gốc dựa trên Lanyon/Poole và site của nhóm convex-optimization-for-all.
+Sau khi push, vào **Settings → Pages → Source: GitHub Actions** để bật triển khai tự động qua `.github/workflows/pages.yml`.
