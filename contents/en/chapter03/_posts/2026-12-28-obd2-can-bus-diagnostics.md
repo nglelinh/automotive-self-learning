@@ -33,7 +33,7 @@ To someone familiar with distributed systems and observability, a modern car is 
 
 <figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
 <img src="{{ site.baseurl }}/assets/images/topics/ch03-obd2-connector.jpg" alt="Female OBD-II 16-pin connector in a car" style="max-width:100%;height:auto;display:block;margin:0 auto;">
-<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">16-pin female OBD-II diagnostic link connector (DLC), typically located under the dashboard on the driver's side. (Photo: <a href="https://commons.wikimedia.org/wiki/File:2016-07_ODB-II_connector_01.JPG" target="_blank" rel="noopener">0x010C · CC BY-SA 4.0</a>)</figcaption>
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">16-pin female OBD-II diagnostic link connector (DLC), typically located under the dashboard on the driver's side.</figcaption>
 </figure>
 
 ## Key Parts & How It Works

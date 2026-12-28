@@ -32,7 +32,7 @@ Mỗi khi dừng đèn đỏ, tính năng i-Stop tự tắt động cơ nhưng �
 
 <figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
 <img src="{{ site.baseurl }}/assets/images/topics/ch03-battery-check.jpg" alt="Kỹ thuật viên đo điện áp ắc quy 12V ô tô" style="max-width:100%;height:auto;display:block;margin:0 auto;">
-<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Đo kiểm điện áp ắc quy 12V bằng đồng hồ vạn năng để đánh giá trạng thái sạc (SOC) và hệ thống sạc máy phát. (Ảnh: <a href="https://commons.wikimedia.org/wiki/File:Auto_mechanic_checking_old_car_battery_voltage.jpg" target="_blank" rel="noopener">Shixart1985 · CC BY 2.0</a>)</figcaption>
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Đo kiểm điện áp ắc quy 12V bằng đồng hồ vạn năng để đánh giá trạng thái sạc (SOC) và hệ thống sạc máy phát.</figcaption>
 </figure>
 
 ## Các bộ phận & Cách hoạt động

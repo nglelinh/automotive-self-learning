@@ -32,12 +32,12 @@ A **camshaft-driven HPFP** (marked `DENSO` on `fig08`) boosts pressure dramatica
 
 <figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
 <img src="{{ site.baseurl }}/assets/images/topics/ch01-fuel-rail.jpg" alt="Multi-point gasoline fuel injection rail" style="max-height:460px;width:auto;margin:0 auto;display:block;">
-<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Gasoline fuel injection rail with mounted injectors supplying pressurized fuel to each cylinder. (Photo: <a href="https://commons.wikimedia.org/wiki/File:Multi-point_Gasoline_fuel_injection_rail.jpg" target="_blank" rel="noopener">Flickr user storem · CC BY-SA 2.0</a>)</figcaption>
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">Gasoline fuel injection rail with mounted injectors supplying pressurized fuel to each cylinder.</figcaption>
 </figure>
 
 <figure class="lab-figure" style="margin:1.25rem 0;text-align:center;">
 <img src="{{ site.baseurl }}/assets/images/topics/ch01-common-rail-injector.jpg" alt="Bosch high-pressure common rail fuel injector" style="max-width:100%;height:auto;display:block;margin:0 auto;">
-<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">High-pressure fuel injector assembly illustrating the steel body, precision nozzle tip, and electrical solenoid connector. (Photo: <a href="https://commons.wikimedia.org/wiki/File:Bosch_common_rail_injector_(cropped).JPG" target="_blank" rel="noopener">Panoha · CC BY-SA 3.0</a>)</figcaption>
+<figcaption style="font-size:0.88rem;color:#555;margin-top:0.4rem;">High-pressure fuel injector assembly illustrating the steel body, precision nozzle tip, and electrical solenoid connector.</figcaption>
 </figure>
 
 ## Key Parts & How It Works
