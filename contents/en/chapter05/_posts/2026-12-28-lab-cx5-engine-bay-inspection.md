@@ -52,12 +52,12 @@ Click any image to zoom; open `<details>` underneath to inspect the unmarked ori
 <figure class="lab-figure">
   <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/annotated/fig01-firewall-hpfp-brake.jpg" alt="Photo 01 annotated showing DOT 3 brake fluid reservoir, Varta battery, GDI HPFP, green clip, and heat shield">
   <figcaption>Photo 01 · Driver-Side Firewall (Brake Fluid & GDI HPFP) — numbered annotation view (click to zoom).</figcaption>
-  <div class="lab-figure-orig">
-    <details markdown="1">
-      <summary>View unmarked original photo for cross-checking</summary>
-      <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig01-firewall-hpfp-brake.jpg" alt="Original: Photo 01 annotated showing DOT 3 brake fluid reservoir, Varta battery, GDI HPFP, green clip, and heat shield">
-    </details>
-  </div>
+<div class="lab-figure-orig">
+<details>
+<summary>View unmarked original photo for cross-checking</summary>
+<img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig01-firewall-hpfp-brake.jpg" alt="Original: Photo 01 annotated showing DOT 3 brake fluid reservoir, Varta battery, GDI HPFP, green clip, and heat shield">
+</details>
+</div>
 </figure>
 
 | # | Component | Function & DIY Maintenance Note |
@@ -73,12 +73,12 @@ Click any image to zoom; open `<details>` underneath to inspect the unmarked ori
 <figure class="lab-figure">
   <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/annotated/fig05-driver-side-battery-fuse-ecu.jpg" alt="Photo 05 annotated showing Varta Q85 EFB battery, fuse box, PCM/ECU, airbox, PE01 MAF, and left strut mount">
   <figcaption>Photo 05 · Driver-Side Engine Bay (Vehicle Left) — numbered annotation view (click to zoom).</figcaption>
-  <div class="lab-figure-orig">
-    <details markdown="1">
-      <summary>View unmarked original photo for cross-checking</summary>
-      <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig05-driver-side-battery-fuse-ecu.jpg" alt="Original: Photo 05 annotated showing Varta Q85 EFB battery, fuse box, PCM/ECU, airbox, PE01 MAF, and left strut mount">
-    </details>
-  </div>
+<div class="lab-figure-orig">
+<details>
+<summary>View unmarked original photo for cross-checking</summary>
+<img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig05-driver-side-battery-fuse-ecu.jpg" alt="Original: Photo 05 annotated showing Varta Q85 EFB battery, fuse box, PCM/ECU, airbox, PE01 MAF, and left strut mount">
+</details>
+</div>
 </figure>
 
 | # | Component | Function & DIY Maintenance Note |
@@ -96,12 +96,12 @@ Click any image to zoom; open `<details>` underneath to inspect the unmarked ori
 <figure class="lab-figure">
   <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/annotated/fig06-engine-diagonal-coils-mount.jpg" alt="Photo 06 annotated showing 4 ignition coils, oil cap, yellow dipstick, intake manifold, hydraulic mount, A/C hose, and alternator">
   <figcaption>Photo 06 · Skyactiv-G Engine Diagonal View (from Passenger Side) — numbered annotation view (click to zoom).</figcaption>
-  <div class="lab-figure-orig">
-    <details markdown="1">
-      <summary>View unmarked original photo for cross-checking</summary>
-      <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig06-engine-diagonal-coils-mount.jpg" alt="Original: Photo 06 annotated showing 4 ignition coils, oil cap, yellow dipstick, intake manifold, hydraulic mount, A/C hose, and alternator">
-    </details>
-  </div>
+<div class="lab-figure-orig">
+<details>
+<summary>View unmarked original photo for cross-checking</summary>
+<img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig06-engine-diagonal-coils-mount.jpg" alt="Original: Photo 06 annotated showing 4 ignition coils, oil cap, yellow dipstick, intake manifold, hydraulic mount, A/C hose, and alternator">
+</details>
+</div>
 </figure>
 
 | # | Component | Function & DIY Maintenance Note |
@@ -119,12 +119,12 @@ Click any image to zoom; open `<details>` underneath to inspect the unmarked ori
 <figure class="lab-figure">
   <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/annotated/fig07-passenger-side-abs-washer.jpg" alt="Photo 07 annotated showing blue washer cap, ABS/DSC hydraulic unit, hydraulic engine mount, alternator, and A/C hose">
   <figcaption>Photo 07 · Passenger-Side Engine Bay (Vehicle Right) — numbered annotation view (click to zoom).</figcaption>
-  <div class="lab-figure-orig">
-    <details markdown="1">
-      <summary>View unmarked original photo for cross-checking</summary>
-      <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig07-passenger-side-abs-washer.jpg" alt="Original: Photo 07 annotated showing blue washer cap, ABS/DSC hydraulic unit, hydraulic engine mount, alternator, and A/C hose">
-    </details>
-  </div>
+<div class="lab-figure-orig">
+<details>
+<summary>View unmarked original photo for cross-checking</summary>
+<img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig07-passenger-side-abs-washer.jpg" alt="Original: Photo 07 annotated showing blue washer cap, ABS/DSC hydraulic unit, hydraulic engine mount, alternator, and A/C hose">
+</details>
+</div>
 </figure>
 
 | # | Component | Function & DIY Maintenance Note |
@@ -140,12 +140,12 @@ Click any image to zoom; open `<details>` underneath to inspect the unmarked ori
 <figure class="lab-figure">
   <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/annotated/fig08-intake-maf-throttle-body.jpg" alt="Photo 08 annotated showing airbox, PE01 MAF sensor, corrugated duct, throttle body, ECU, battery, and fuse box">
   <figcaption>Photo 08 · Air Intake Tract & Throttle Body (Denso HPFP visible upper left) — numbered annotation view (click to zoom).</figcaption>
-  <div class="lab-figure-orig">
-    <details markdown="1">
-      <summary>View unmarked original photo for cross-checking</summary>
-      <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig08-intake-maf-throttle-body.jpg" alt="Original: Photo 08 annotated showing airbox, PE01 MAF sensor, corrugated duct, throttle body, ECU, battery, and fuse box">
-    </details>
-  </div>
+<div class="lab-figure-orig">
+<details>
+<summary>View unmarked original photo for cross-checking</summary>
+<img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig08-intake-maf-throttle-body.jpg" alt="Original: Photo 08 annotated showing airbox, PE01 MAF sensor, corrugated duct, throttle body, ECU, battery, and fuse box">
+</details>
+</div>
 </figure>
 
 | # | Component | Function & DIY Maintenance Note |
@@ -163,12 +163,12 @@ Click any image to zoom; open `<details>` underneath to inspect the unmarked ori
 <figure class="lab-figure">
   <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/annotated/fig09-engine-top-down-overview.jpg" alt="Photo 09 annotated top-down view of Skyactiv-G engine and 4-runner intake manifold">
   <figcaption>Photo 09 · Top-Down View of Skyactiv-G Engine — numbered annotation view (click to zoom).</figcaption>
-  <div class="lab-figure-orig">
-    <details markdown="1">
-      <summary>View unmarked original photo for cross-checking</summary>
-      <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig09-engine-top-down-overview.jpg" alt="Original: Photo 09 annotated top-down view of Skyactiv-G engine and 4-runner intake manifold">
-    </details>
-  </div>
+<div class="lab-figure-orig">
+<details>
+<summary>View unmarked original photo for cross-checking</summary>
+<img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig09-engine-top-down-overview.jpg" alt="Original: Photo 09 annotated top-down view of Skyactiv-G engine and 4-runner intake manifold">
+</details>
+</div>
 </figure>
 
 | # | Component | Function & DIY Maintenance Note |
@@ -185,12 +185,12 @@ Click any image to zoom; open `<details>` underneath to inspect the unmarked ori
 <figure class="lab-figure">
   <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/annotated/fig10-engine-bay-full-overview.jpg" alt="Photo 10 annotated full engine bay overview of Mazda CX-5 Skyactiv-G">
   <figcaption>Photo 10 · Full Engine Bay Overview (Facing Windshield from Bumper) — numbered annotation view (click to zoom).</figcaption>
-  <div class="lab-figure-orig">
-    <details markdown="1">
-      <summary>View unmarked original photo for cross-checking</summary>
-      <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig10-engine-bay-full-overview.jpg" alt="Original: Photo 10 annotated full engine bay overview of Mazda CX-5 Skyactiv-G">
-    </details>
-  </div>
+<div class="lab-figure-orig">
+<details>
+<summary>View unmarked original photo for cross-checking</summary>
+<img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig10-engine-bay-full-overview.jpg" alt="Original: Photo 10 annotated full engine bay overview of Mazda CX-5 Skyactiv-G">
+</details>
+</div>
 </figure>
 
 | # | Component | Vehicle Side (LHD) |

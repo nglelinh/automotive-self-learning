@@ -45,12 +45,12 @@ Rainwater flashing off a hot muffler leaves harmless chalky mineral streaks. Lik
 <figure class="lab-figure">
   <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/annotated/fig02-rear-right-suspension-muffler.jpg" alt="Photo 02 annotated rear right underbody showing muffler, tailpipe, spring, shock, control arm, and brake caliper">
   <figcaption>Photo 02 · Rear Right (Passenger Side) Underbody — numbered annotation view (click to zoom).</figcaption>
-  <div class="lab-figure-orig">
-    <details markdown="1">
-      <summary>View unmarked original photo for cross-checking</summary>
-      <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig02-rear-right-suspension-muffler.jpg" alt="Original: Photo 02 annotated rear right underbody showing muffler, tailpipe, spring, shock, control arm, and brake caliper">
-    </details>
-  </div>
+<div class="lab-figure-orig">
+<details>
+<summary>View unmarked original photo for cross-checking</summary>
+<img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig02-rear-right-suspension-muffler.jpg" alt="Original: Photo 02 annotated rear right underbody showing muffler, tailpipe, spring, shock, control arm, and brake caliper">
+</details>
+</div>
 </figure>
 
 | # | Component | Observed Condition & Care Note |
@@ -67,12 +67,12 @@ Rainwater flashing off a hot muffler leaves harmless chalky mineral streaks. Lik
 <figure class="lab-figure">
   <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/annotated/fig03-rear-center-flange-subframe.jpg" alt="Photo 03 annotated rear center underbody showing exhaust flange joint, center pipe, subframe, and splash shields">
   <figcaption>Photo 03 · Rear Center Underbody (Exhaust Flange & Subframe) — numbered annotation view (click to zoom).</figcaption>
-  <div class="lab-figure-orig">
-    <details markdown="1">
-      <summary>View unmarked original photo for cross-checking</summary>
-      <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig03-rear-center-flange-subframe.jpg" alt="Original: Photo 03 annotated rear center underbody showing exhaust flange joint, center pipe, subframe, and splash shields">
-    </details>
-  </div>
+<div class="lab-figure-orig">
+<details>
+<summary>View unmarked original photo for cross-checking</summary>
+<img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig03-rear-center-flange-subframe.jpg" alt="Original: Photo 03 annotated rear center underbody showing exhaust flange joint, center pipe, subframe, and splash shields">
+</details>
+</div>
 </figure>
 
 | # | Component | Observed Condition & Care Note |
@@ -88,12 +88,12 @@ Rainwater flashing off a hot muffler leaves harmless chalky mineral streaks. Lik
 <figure class="lab-figure">
   <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/annotated/fig04-rear-left-hanger-shield.jpg" alt="Photo 04 annotated rear left underbody showing exhaust hanger, heat shield, muffler, coil spring, and control arm">
   <figcaption>Photo 04 · Rear Left (Driver Side) Underbody — numbered annotation view (click to zoom).</figcaption>
-  <div class="lab-figure-orig">
-    <details markdown="1">
-      <summary>View unmarked original photo for cross-checking</summary>
-      <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig04-rear-left-hanger-shield.jpg" alt="Original: Photo 04 annotated rear left underbody showing exhaust hanger, heat shield, muffler, coil spring, and control arm">
-    </details>
-  </div>
+<div class="lab-figure-orig">
+<details>
+<summary>View unmarked original photo for cross-checking</summary>
+<img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig04-rear-left-hanger-shield.jpg" alt="Original: Photo 04 annotated rear left underbody showing exhaust hanger, heat shield, muffler, coil spring, and control arm">
+</details>
+</div>
 </figure>
 
 | # | Component | Observed Condition & Care Note |

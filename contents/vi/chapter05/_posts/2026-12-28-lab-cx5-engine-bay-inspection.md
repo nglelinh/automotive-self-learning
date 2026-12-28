@@ -52,12 +52,12 @@ Nhấn vào từng ảnh để phóng to; mở mục `<details>` dưới mỗi �
 <figure class="lab-figure">
   <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/annotated/fig01-firewall-hpfp-brake.jpg" alt="Ảnh 1 đánh dấu bình dầu phanh DOT 3, ắc quy Varta, bơm xăng cao áp HPFP và cách nhiệt vách ngăn CX-5">
   <figcaption>Ảnh 01 · Vách ngăn phía bên lái (Bình dầu phanh & Bơm xăng cao áp GDI) — bản đã đánh dấu số hiệu (nhấn vào ảnh để phóng to).</figcaption>
-  <div class="lab-figure-orig">
-    <details markdown="1">
-      <summary>Xem ảnh gốc chưa đánh dấu để đối chiếu</summary>
-      <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig01-firewall-hpfp-brake.jpg" alt="Ảnh gốc: Ảnh 1 đánh dấu bình dầu phanh DOT 3, ắc quy Varta, bơm xăng cao áp HPFP và cách nhiệt vách ngăn CX-5">
-    </details>
-  </div>
+<div class="lab-figure-orig">
+<details>
+<summary>Xem ảnh gốc chưa đánh dấu để đối chiếu</summary>
+<img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig01-firewall-hpfp-brake.jpg" alt="Ảnh gốc: Ảnh 1 đánh dấu bình dầu phanh DOT 3, ắc quy Varta, bơm xăng cao áp HPFP và cách nhiệt vách ngăn CX-5">
+</details>
+</div>
 </figure>
 
 | Số | Bộ phận | Vai trò & Lưu ý bảo dưỡng tại nhà |
@@ -73,12 +73,12 @@ Nhấn vào từng ảnh để phóng to; mở mục `<details>` dưới mỗi �
 <figure class="lab-figure">
   <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/annotated/fig05-driver-side-battery-fuse-ecu.jpg" alt="Ảnh 5 đánh dấu ắc quy Varta EFB Q85, hộp cầu chì, ECU, hộp lọc gió, cảm biến MAF và bát bèo trái CX-5">
   <figcaption>Ảnh 05 · Khoang động cơ phía bên trái xe / bên lái — bản đã đánh dấu số hiệu (nhấn vào ảnh để phóng to).</figcaption>
-  <div class="lab-figure-orig">
-    <details markdown="1">
-      <summary>Xem ảnh gốc chưa đánh dấu để đối chiếu</summary>
-      <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig05-driver-side-battery-fuse-ecu.jpg" alt="Ảnh gốc: Ảnh 5 đánh dấu ắc quy Varta EFB Q85, hộp cầu chì, ECU, hộp lọc gió, cảm biến MAF và bát bèo trái CX-5">
-    </details>
-  </div>
+<div class="lab-figure-orig">
+<details>
+<summary>Xem ảnh gốc chưa đánh dấu để đối chiếu</summary>
+<img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig05-driver-side-battery-fuse-ecu.jpg" alt="Ảnh gốc: Ảnh 5 đánh dấu ắc quy Varta EFB Q85, hộp cầu chì, ECU, hộp lọc gió, cảm biến MAF và bát bèo trái CX-5">
+</details>
+</div>
 </figure>
 
 | Số | Bộ phận | Vai trò & Lưu ý bảo dưỡng tại nhà |
@@ -96,12 +96,12 @@ Nhấn vào từng ảnh để phóng to; mở mục `<details>` dưới mỗi �
 <figure class="lab-figure">
   <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/annotated/fig06-engine-diagonal-coils-mount.jpg" alt="Ảnh 6 đánh dấu 4 bô-bin, nắp nhớt, que thăm nhớt vàng, cổ góp hút, chân máy thủy lực, ống A/C và máy phát điện CX-5">
   <figcaption>Ảnh 06 · Thân động cơ Skyactiv-G nhìn chéo từ bên phụ — bản đã đánh dấu số hiệu (nhấn vào ảnh để phóng to).</figcaption>
-  <div class="lab-figure-orig">
-    <details markdown="1">
-      <summary>Xem ảnh gốc chưa đánh dấu để đối chiếu</summary>
-      <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig06-engine-diagonal-coils-mount.jpg" alt="Ảnh gốc: Ảnh 6 đánh dấu 4 bô-bin, nắp nhớt, que thăm nhớt vàng, cổ góp hút, chân máy thủy lực, ống A/C và máy phát điện CX-5">
-    </details>
-  </div>
+<div class="lab-figure-orig">
+<details>
+<summary>Xem ảnh gốc chưa đánh dấu để đối chiếu</summary>
+<img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig06-engine-diagonal-coils-mount.jpg" alt="Ảnh gốc: Ảnh 6 đánh dấu 4 bô-bin, nắp nhớt, que thăm nhớt vàng, cổ góp hút, chân máy thủy lực, ống A/C và máy phát điện CX-5">
+</details>
+</div>
 </figure>
 
 | Số | Bộ phận | Vai trò & Lưu ý bảo dưỡng tại nhà |
@@ -119,12 +119,12 @@ Nhấn vào từng ảnh để phóng to; mở mục `<details>` dưới mỗi �
 <figure class="lab-figure">
   <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/annotated/fig07-passenger-side-abs-washer.jpg" alt="Ảnh 7 đánh dấu nắp xanh nước rửa kính, cụm bơm phanh ABS/DSC, chân máy thủy lực, máy phát điện và ống A/C CX-5">
   <figcaption>Ảnh 07 · Khoang động cơ phía bên phải xe / bên phụ — bản đã đánh dấu số hiệu (nhấn vào ảnh để phóng to).</figcaption>
-  <div class="lab-figure-orig">
-    <details markdown="1">
-      <summary>Xem ảnh gốc chưa đánh dấu để đối chiếu</summary>
-      <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig07-passenger-side-abs-washer.jpg" alt="Ảnh gốc: Ảnh 7 đánh dấu nắp xanh nước rửa kính, cụm bơm phanh ABS/DSC, chân máy thủy lực, máy phát điện và ống A/C CX-5">
-    </details>
-  </div>
+<div class="lab-figure-orig">
+<details>
+<summary>Xem ảnh gốc chưa đánh dấu để đối chiếu</summary>
+<img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig07-passenger-side-abs-washer.jpg" alt="Ảnh gốc: Ảnh 7 đánh dấu nắp xanh nước rửa kính, cụm bơm phanh ABS/DSC, chân máy thủy lực, máy phát điện và ống A/C CX-5">
+</details>
+</div>
 </figure>
 
 | Số | Bộ phận | Vai trò & Lưu ý bảo dưỡng tại nhà |
@@ -140,12 +140,12 @@ Nhấn vào từng ảnh để phóng to; mở mục `<details>` dưới mỗi �
 <figure class="lab-figure">
   <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/annotated/fig08-intake-maf-throttle-body.jpg" alt="Ảnh 8 đánh dấu hộp lọc gió, cảm biến MAF PE01, ống cao su ruột gà, bướm ga điện tử, ECU, ắc quy và hộp cầu chì CX-5">
   <figcaption>Ảnh 08 · Cụm đường nạp khí & Bướm ga điện tử (thấy rõ nhãn Denso HPFP góc trên trái) — bản đã đánh dấu số hiệu (nhấn vào ảnh để phóng to).</figcaption>
-  <div class="lab-figure-orig">
-    <details markdown="1">
-      <summary>Xem ảnh gốc chưa đánh dấu để đối chiếu</summary>
-      <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig08-intake-maf-throttle-body.jpg" alt="Ảnh gốc: Ảnh 8 đánh dấu hộp lọc gió, cảm biến MAF PE01, ống cao su ruột gà, bướm ga điện tử, ECU, ắc quy và hộp cầu chì CX-5">
-    </details>
-  </div>
+<div class="lab-figure-orig">
+<details>
+<summary>Xem ảnh gốc chưa đánh dấu để đối chiếu</summary>
+<img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig08-intake-maf-throttle-body.jpg" alt="Ảnh gốc: Ảnh 8 đánh dấu hộp lọc gió, cảm biến MAF PE01, ống cao su ruột gà, bướm ga điện tử, ECU, ắc quy và hộp cầu chì CX-5">
+</details>
+</div>
 </figure>
 
 | Số | Bộ phận | Vai trò & Lưu ý bảo dưỡng tại nhà |
@@ -163,12 +163,12 @@ Nhấn vào từng ảnh để phóng to; mở mục `<details>` dưới mỗi �
 <figure class="lab-figure">
   <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/annotated/fig09-engine-top-down-overview.jpg" alt="Ảnh 9 đánh dấu góc nhìn thẳng từ trên xuống khối động cơ Skyactiv-G và cổ góp nạp 4 nhánh">
   <figcaption>Ảnh 09 · Góc nhìn thẳng từ trên xuống khối động cơ Skyactiv-G — bản đã đánh dấu số hiệu (nhấn vào ảnh để phóng to).</figcaption>
-  <div class="lab-figure-orig">
-    <details markdown="1">
-      <summary>Xem ảnh gốc chưa đánh dấu để đối chiếu</summary>
-      <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig09-engine-top-down-overview.jpg" alt="Ảnh gốc: Ảnh 9 đánh dấu góc nhìn thẳng từ trên xuống khối động cơ Skyactiv-G và cổ góp nạp 4 nhánh">
-    </details>
-  </div>
+<div class="lab-figure-orig">
+<details>
+<summary>Xem ảnh gốc chưa đánh dấu để đối chiếu</summary>
+<img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig09-engine-top-down-overview.jpg" alt="Ảnh gốc: Ảnh 9 đánh dấu góc nhìn thẳng từ trên xuống khối động cơ Skyactiv-G và cổ góp nạp 4 nhánh">
+</details>
+</div>
 </figure>
 
 | Số | Bộ phận | Vai trò & Lưu ý bảo dưỡng tại nhà |
@@ -185,12 +185,12 @@ Nhấn vào từng ảnh để phóng to; mở mục `<details>` dưới mỗi �
 <figure class="lab-figure">
   <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/annotated/fig10-engine-bay-full-overview.jpg" alt="Ảnh 10 đánh dấu tổng thể toàn bộ khoang động cơ Mazda CX-5 Skyactiv-G">
   <figcaption>Ảnh 10 · Bản đồ tổng thể toàn khoang động cơ (đứng trước xe nhìn vào) — bản đã đánh dấu số hiệu (nhấn vào ảnh để phóng to).</figcaption>
-  <div class="lab-figure-orig">
-    <details markdown="1">
-      <summary>Xem ảnh gốc chưa đánh dấu để đối chiếu</summary>
-      <img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig10-engine-bay-full-overview.jpg" alt="Ảnh gốc: Ảnh 10 đánh dấu tổng thể toàn bộ khoang động cơ Mazda CX-5 Skyactiv-G">
-    </details>
-  </div>
+<div class="lab-figure-orig">
+<details>
+<summary>Xem ảnh gốc chưa đánh dấu để đối chiếu</summary>
+<img src="{{ site.baseurl }}/assets/images/labs/cx5-2018/original/fig10-engine-bay-full-overview.jpg" alt="Ảnh gốc: Ảnh 10 đánh dấu tổng thể toàn bộ khoang động cơ Mazda CX-5 Skyactiv-G">
+</details>
+</div>
 </figure>
 
 | Số | Bộ phận | Vị trí theo xe (LHD) |
